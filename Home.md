@@ -599,7 +599,9 @@ target="_blank"><span style='font-size:11.5pt;line-height:107%;background:white'
 
 <h1>Ejecución de escenarios en kraken</h1>
 
-<p class=MsoNormal>Código para ejecución de pruebas: krakenSource.zip</p>
+<p class=MsoNormal>Código para ejecución de pruebas: [krakensource.zip](https://github.com/raulgsalguero82/PruebasAutomaticas-Ghost/blob/master/krakensource.zip?raw=true)</p>
+<p class=MsoNormal>Los resultados de las pruebas se pueden ver en: [https://github.com/raulgsalguero82/PruebasAutomaticas-Ghost/blob/master/Kraken-Resultados.zip?raw=true](Kraken-Resultados.zip) </p>
+
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'>1-<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>Instalar
